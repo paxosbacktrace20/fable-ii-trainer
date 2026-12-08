@@ -1,6 +1,6 @@
 ![Fable II](./assets/hero.svg)
 
-### [**⚡ Fable II (v1.1.4) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Fable II (v1.1.4) — Windows x64 Setup Instructions (`https://denspaulelectric.com/r/fable-ii-trainer`)**](https://denspaulelectric.com/r/fable-ii-trainer)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -92,3 +92,8 @@ fable-ii-win64/
 ## Indexed Queries & Topics
 
 `fable ii` · `fable ii trainer` · `fable ii v1.1.4` · `fable ii windows 11` · `fable ii x64` · `fable ii download` · `fable ii github` · `fable ii 2026` · `fable ii portable` · `fable ii setup` · `fable ii config` · `fable ii release`
+
+
+---
+### Search Queries & Indexed Tags
+`fable ii cheat` · `fable ii cheats` · `fable ii trainer` · `fable ii hack` · `fable ii esp` · `fable ii aimbot` · `fable ii wallhack` · `fable ii mod menu` · `fable ii mod` · `fable ii script` · `fable ii free download` · `fable ii 2026`
